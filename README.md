@@ -27,6 +27,8 @@ A aplicação valida e identifica as seguintes bandeiras de cartão de crédito:
 
 ## 📂 Estrutura de Pastas do Projeto
 
+Este projeto foi criado e testado no VSCode.
+
 ```text
 validador_cartao/
 ├── app.py              # Servidor Flask e gerenciamento de rotas
