@@ -33,6 +33,7 @@ validador_cartao/
 ├── validator.py        # Lógica de validação das bandeiras por prefixo
 └── templates/
     └── index.html      # Interface gráfica web (HTML/CSS)
+```
 
 ## 🛠️ Como Executar o Projeto
 
@@ -42,37 +43,42 @@ validador_cartao/
 ### Passo a Passo
 
 1. **Clonar o repositório:**
+
     ```bash
     git clone [https://github.com/seu-usuario/validador-cartao.git](https://github.com/seu-usuario/validador-cartao.git)
     cd validador-cartao 
     ```
-2. **(Opcional) Criar e ativar um ambiente virtual:**
-    * **Linux/macOS:**
+3. **(Opcional) Criar e ativar um ambiente virtual:**
+
+    * **Linux/macOS:** </br>
+   
     ```bash
     python3 -m venv venv
     source venv/bin/activate
     ```
-    * **Windows:**
-    ```bash
+    
+    * **Windows:** </br>
+
+   ```bash
     python -m venv venv
     venv\Scripts\activate
     ```
-3. **Instalar as dependências:**
+5. **Instalar as dependências:**
     ```bash
     pip install flask
     ```
-4. **Iniciar a aplicação:**
+6. **Iniciar a aplicação:**
    ```bash
    python app.py  
    ```
-5. **Acessar a interface web:**  
+7. **Acessar a interface web:**  
    Abra o seu navegador e acesse: `http://127.0.0.1:5000`
 
 ## 🧪 Como Gerar Números para Teste
 
 Para realizar testes práticos com números válidos de diferentes bandeiras, utilize o gerador gratuito do **4Devs**:
 
-👉 **Gerador de Número de Cartão de Crédito - 4Devs**
+👉 [**Gerador de Número de Cartão de Crédito - 4Devs**](https://www.4devs.com.br/gerador_de_numero_cartao_credito)
 
 ### Instruções de Teste:
 1. Acesse o link acima.
